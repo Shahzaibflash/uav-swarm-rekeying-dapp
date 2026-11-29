@@ -1,0 +1,23 @@
+[
+  {
+    "operation": "registerUAV",
+    "baseline": 205256,
+    "optimized": 121754,
+    "saved": 83502,
+    "changePct": -40.68
+  },
+  {
+    "operation": "commitRekeyEpoch",
+    "baseline": 231885,
+    "optimized": 79375,
+    "saved": 152510,
+    "changePct": -65.77
+  },
+  {
+    "operation": "quarantineUAV",
+    "baseline": 128454,
+    "optimized": 39996,
+    "saved": 88458,
+    "changePct": -68.86
+  }
+]

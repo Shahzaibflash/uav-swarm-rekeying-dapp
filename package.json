@@ -1,0 +1,27 @@
+{
+  "name": "uav-swarm-rekeying-dapp",
+  "version": "1.0.0",
+  "private": true,
+  "type": "commonjs",
+  "description": "Multi-UAV swarm mutual authentication and dynamic rekeying governance DApp",
+  "scripts": {
+    "compile": "hardhat compile",
+    "test": "hardhat test",
+    "coverage": "hardhat coverage",
+    "node": "hardhat node",
+    "deploy:local": "hardhat run scripts/deploy.js --network localhost",
+    "gas": "hardhat run scripts/gas-benchmark.js",
+    "abi": "node scripts/export-abi.js",
+    "offchain": "node offchain/src/server.js",
+    "frontend": "npm --prefix frontend run dev"
+  },
+  "devDependencies": {
+    "@nomicfoundation/hardhat-toolbox": "^5.0.0",
+    "hardhat": "^2.22.0"
+  },
+  "dependencies": {
+    "@openzeppelin/contracts": "^5.0.2",
+    "dotenv": "^16.4.5",
+    "ethers": "^6.13.0"
+  }
+}

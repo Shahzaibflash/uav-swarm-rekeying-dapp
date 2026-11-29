@@ -1,0 +1,25 @@
+:root { --bg:#0f141a; --panel:#18202a; --line:#2a3644; --text:#e6edf3; --muted:#8b9aab; --ok:#3fb950; --warn:#d29922; --bad:#f85149; --accent:#58a6ff; }
+@media (prefers-color-scheme: light) { :root { --bg:#f5f7fa; --panel:#fff; --line:#d8dee6; --text:#17202a; --muted:#5b6b7c; --ok:#1a7f37; --warn:#9a6700; --bad:#cf222e; --accent:#0969da; } }
+* { box-sizing: border-box; }
+body { margin:0; background:var(--bg); color:var(--text); font:15px/1.5 system-ui, sans-serif; }
+main { max-width:1100px; margin:0 auto; padding:16px; display:grid; gap:16px; }
+header { display:flex; flex-wrap:wrap; gap:12px; align-items:center; justify-content:space-between; }
+h1 { font-size:20px; margin:0; } h2 { font-size:15px; margin:0 0 10px; }
+.grid { display:grid; gap:16px; grid-template-columns:repeat(auto-fit,minmax(320px,1fr)); }
+.card { background:var(--panel); border:1px solid var(--line); border-radius:8px; padding:14px; min-width:0; }
+.row { display:flex; flex-wrap:wrap; gap:8px; align-items:center; }
+.muted { color:var(--muted); } .mono { font-family:ui-monospace,monospace; font-size:12.5px; word-break:break-all; }
+button { background:var(--accent); color:#fff; border:0; border-radius:6px; padding:7px 12px; font:inherit; cursor:pointer; }
+button.secondary { background:transparent; color:var(--text); border:1px solid var(--line); }
+button.danger { background:var(--bad); }
+button:disabled { opacity:.45; cursor:not-allowed; }
+button:focus-visible, input:focus-visible, select:focus-visible { outline:2px solid var(--accent); outline-offset:2px; }
+input, select { background:var(--bg); color:var(--text); border:1px solid var(--line); border-radius:6px; padding:7px 9px; font:inherit; min-width:0; }
+.pill { display:inline-block; padding:1px 9px; border-radius:99px; font-size:12px; border:1px solid var(--line); }
+.pill.Active,.pill.confirmed { color:var(--ok); border-color:var(--ok); }
+.pill.Registered,.pill.pending,.pill.Suspended { color:var(--warn); border-color:var(--warn); }
+.pill.Revoked,.pill.reverted { color:var(--bad); border-color:var(--bad); }
+table { width:100%; border-collapse:collapse; } th,td { text-align:left; padding:6px 8px; border-bottom:1px solid var(--line); font-size:13.5px; vertical-align:top; }
+.banner { padding:10px 12px; border-radius:6px; border:1px solid var(--warn); color:var(--warn); }
+.banner.bad { border-color:var(--bad); color:var(--bad); }
+.scroll { overflow-x:auto; } ul.log { list-style:none; margin:0; padding:0; max-height:260px; overflow:auto; } ul.log li { padding:5px 0; border-bottom:1px solid var(--line); font-size:13px; }
