@@ -64,7 +64,7 @@ async function main() {
     "Optimizations applied: (1) struct storage-slot packing, (2) events instead of unbounded history arrays, (3) custom errors instead of revert strings, (4) single `memberInfo()` call for cross-contract membership checks.",
     "",
   ].join("\n");
-  const dir = path.join(__dirname, "..", "docs");
+  const dir = path.join(__dirname, "..", "..", "docs");
   fs.writeFileSync(path.join(dir, "gas-results.json"), JSON.stringify(rows, null, 2));
   fs.writeFileSync(path.join(dir, "GAS_REPORT.md"), md);
 }

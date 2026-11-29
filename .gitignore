@@ -1,19 +1,6 @@
-node_modules/
+# Repo-level ignores; source-code/.gitignore holds the code-specific rules
 .env
 .env.*
 !.env.example
-artifacts/
-cache/
-coverage/
-typechain-types/
-frontend/dist/
-frontend/node_modules/
-frontend/.env
-frontend/.env.*
-!frontend/.env.example
-deployments/*.json
-!deployments/.gitkeep
-*.log
-*.key
-*.pem
+node_modules/
 *.zip

@@ -13,7 +13,8 @@
     "gas": "hardhat run scripts/gas-benchmark.js",
     "abi": "node scripts/export-abi.js",
     "offchain": "node offchain/src/server.js",
-    "frontend": "npm --prefix frontend run dev"
+    "frontend": "npm --prefix frontend run dev",
+    "report": "python3 scripts/build-report.py && python3 scripts/audit-report.py"
   },
   "devDependencies": {
     "@nomicfoundation/hardhat-toolbox": "^5.0.0",
